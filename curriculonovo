@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Currículo - Eduardo Trevizani</title>
+    <style>
+        body {
+            background-color: #f9f9f9; 
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 20px;
+        }
+
+        .container {
+            background: #fff;
+            border: 1px solid #000;
+            padding: 20px;
+            margin: auto;
+            max-width: 700px;
+        }
+
+        h1 {
+            border-bottom: 1px solid #000;
+            padding-bottom: 5px;
+            margin-bottom: 15px;
+        }
+
+        h2 {
+            border-left: 3px solid #000;
+            padding-left: 8px;
+            margin-top: 20px;
+        }
+
+        ul {
+            margin-left: 20px;
+            padding-left: 10px;
+        }
+
+        li {
+            margin-bottom: 5px;
+            padding: 3px;
+            border: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Eduardo Trevizani</h1>
+        <p>Email: eduardo@email.com | Telefone: (69) 99221-8815 | Local: Cacoal/RO</p>
+
+        <h2>Resumo Profissional</h2>
+        <p>Profissional dedicado com experiência em tecnologia.</p>
+
+        <h2>Experiência</h2>
+        <ul>
+            <li><strong>Claro</strong> - Cargo: Vendedor (1 mês)</li>
+        </ul>
+
+        <h2>Formação</h2>
+        <ul>
+            <li>Cursando ADS - Uninassau - 2025-2027</li>
+        </ul>
+
+        <h2>Habilidades</h2>
+        <ul>
+            <li>Simpatia e abordagem positiva</li>
+            <li>Pontualidade</li>
+            <li>Facilidade com tecnologia</li>
+        </ul>
+    </div>
+
+</body>
+</html>
